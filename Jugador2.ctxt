@@ -1,0 +1,10 @@
+#BlueJ class context
+comment0.target=Jugador2
+comment0.text=\r\n\ Michael\ Steven\ Taborda\ Ceron\r\n\ David\ Marin\r\n\ Juego\ Ping\ Pong\ Modificado\r\n
+comment1.params=
+comment1.target=void\ Jugador2()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=direccion
+comment3.target=void\ setDireccion(int)
+numComments=4
